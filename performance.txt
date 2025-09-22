@@ -1,0 +1,3 @@
+Tiempo total de simulación: 4 segundos
+Número de eventos: 1000
+Tiempo promedio entre eventos:  segundos
